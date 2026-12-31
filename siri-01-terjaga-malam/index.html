@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="ms" data-lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terjaga Malam: Zikir Sebelum Doa</title><meta name="description" content="Rahsia al-Qur'an &amp; Doa, Siri 01: zikir bagi orang yang terjaga pada waktu malam (al-Bukhari 1154), maknanya dan huraian ulama. Nota renungan dwibahasa AtTartil.">
+<meta property="og:title" content="Terjaga Malam: Zikir Sebelum Doa · Rahsia al-Qur'an &amp; Doa Siri 01 | AtTartil"><meta property="og:description" content="Empat bahagian zikir, kemudian doa: hadis 'Ubadah bin as-Samit dan huraian ulama."><link rel="canonical" href="https://rahsia-quran-doa.vercel.app/siri-01-terjaga-malam/"><meta property="og:url" content="https://rahsia-quran-doa.vercel.app/siri-01-terjaga-malam/"><meta property="og:type" content="website"><meta property="og:image" content="https://rahsia-quran-doa.vercel.app/siri-01-terjaga-malam/ilmuan-poster-ms.jpg">
+<link rel="icon" href="attartil-logo.png">
+<style>
+:root{
+  --hutan:#10301f;      /* deep forest */
+  --hijau:#2f7a10;      /* logo green, softened */
+  --daun:#3d9002;       /* logo centre */
+  --lime:#9ad102;       /* logo ring */
+  --kuning:#ffe14d;     /* logo yellow, softened */
+  --kuning-pucat:#fff7cf;
+  --hitam:#141414;
+  --kertas:#fbfaf3;
+  --kad:#ffffff;
+  --lembut:#f1f6e6;
+  --teks:#1f2420;
+  --redup:#5b6658;
+  --garis:#e3e9d6;
+  --ayat:#24600c;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --kertas:#0e1510; --kad:#151e17; --lembut:#1a2a1c; --teks:#ecefe7; --redup:#a7b3a3;
+    --garis:#273626; --ayat:#b5e05a; --kuning-pucat:#2a2711; --hijau:#9ad102;
+  }
+}
+:root[data-theme="dark"]{
+  --kertas:#0e1510; --kad:#151e17; --lembut:#1a2a1c; --teks:#ecefe7; --redup:#a7b3a3;
+  --garis:#273626; --ayat:#b5e05a; --kuning-pucat:#2a2711; --hijau:#9ad102;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--kertas);color:var(--teks);
+  font-family:"Lora",Georgia,serif;font-size:18px;line-height:1.85}
+
+/* language switching */
+.lang-in{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+#lang-ms:checked ~ * .en,#lang-ms:checked ~ .en{display:none!important}
+#lang-en:checked ~ * .ms,#lang-en:checked ~ .ms{display:none!important}
+
+/* TOP BAR */
+.bar{position:sticky;top:0;z-index:10;background:rgba(16,48,31,.94);backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);border-bottom:3px solid var(--lime)}
+.bar .in{max-width:780px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:10px}
+.bar img{width:38px;height:38px;border-radius:50%;flex:none}
+.bar .nm{color:#fff;font-family:"Inter",system-ui,sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.06em;line-height:1.25;flex:1;min-width:0}
+.bar .nm small{display:block;color:var(--kuning);font-weight:500;letter-spacing:.04em}
+.toggle{display:flex;background:#0a1f14;border:1px solid #2c5a1b;border-radius:999px;padding:3px;flex:none}
+.toggle label{display:inline-flex;line-height:normal;align-items:center;user-select:none;-webkit-user-select:none;appearance:none;border:0;background:transparent;color:#cfe3c4;font-family:"Inter",system-ui,sans-serif;
+  font-weight:600;font-size:.8rem;padding:6px 13px;border-radius:999px;cursor:pointer;min-height:32px}
+#lang-ms:checked ~ * .toggle label[for="lang-ms"],#lang-en:checked ~ * .toggle label[for="lang-en"]{background:var(--kuning);color:var(--hitam)}
+#lang-ms:focus-visible ~ * .toggle label[for="lang-ms"],#lang-en:focus-visible ~ * .toggle label[for="lang-en"]{outline:2px solid var(--lime);outline-offset:2px}
+
+/* HERO */
+header.hero{position:relative;overflow:hidden;color:#fff;text-align:center;
+  background:radial-gradient(110% 80% at 50% 0%,#2f6a17 0%,#16402a 55%,#0d2618 100%);padding:44px 16px 54px}
+header.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+  border:2px solid rgba(154,209,2,.18);left:50%;top:-250px;transform:translateX(-50%)}
+header.hero::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+  border:2px solid rgba(255,225,77,.14);left:50%;top:-170px;transform:translateX(-50%)}
+.hero .logo{position:relative;z-index:1;width:112px;height:112px;margin:0 auto 18px;border-radius:50%;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero .tag{position:relative;z-index:1;display:inline-block;font-family:"Inter",system-ui,sans-serif;font-size:.72rem;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--hitam);background:var(--kuning);padding:3px 12px;border-radius:999px}
+.hero .ar-big{position:relative;z-index:1;font-family:AmiriAr,"Amiri",serif;font-size:2.3rem;line-height:1.6;color:var(--kuning);margin:16px 0 0}
+.hero h1{position:relative;z-index:1;font-weight:600;font-size:2rem;line-height:1.3;margin:8px 0 10px}
+.hero p.sub{position:relative;z-index:1;font-style:italic;color:#dcead2;margin:0 auto;max-width:540px;font-size:1.02rem}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 56px}
+.ar{font-family:AmiriAr,"Amiri",serif;direction:rtl;line-height:2.1}
+.ayat{font-family:AmiriAr,"Amiri",serif;direction:rtl;font-size:1.55rem;line-height:2.35;color:var(--ayat);text-align:center;margin:.3em 0 .5em}
+
+section{margin-top:44px}
+h2{font-size:1.32rem;color:var(--teks);margin:0 0 14px;display:flex;align-items:center;gap:12px;line-height:1.35}
+h2 .no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--hutan);color:var(--kuning);
+  font-family:"Inter",system-ui,sans-serif;font-size:.9rem;display:grid;place-items:center;font-weight:600;
+  box-shadow:0 0 0 3px var(--lime)}
+.pembuka{font-size:1.14rem;font-style:italic;margin:40px 0 0;padding:20px 22px;border-radius:14px;
+  background:var(--kuning-pucat);border-left:5px solid var(--kuning);position:relative}
+.label{display:inline-block;font-family:"Inter",system-ui,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  padding:3px 11px;border-radius:999px;margin-bottom:10px}
+.l-video{background:var(--hutan);color:var(--kuning)}
+.l-ayat{background:var(--lembut);color:var(--hijau);border:1px solid var(--garis)}
+.l-ulama{background:var(--kuning);color:var(--hitam)}
+.l-renung{background:rgba(255,225,77,.16);color:var(--kuning);border:1px solid rgba(255,225,77,.4)}
+.nota-kecil{font-size:.9rem;color:var(--redup)}
+mark{background:linear-gradient(transparent 58%,rgba(255,225,77,.55) 58%);color:inherit;padding:0 2px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) mark{background:linear-gradient(transparent 58%,rgba(255,225,77,.28) 58%)}}
+:root[data-theme="dark"] mark{background:linear-gradient(transparent 58%,rgba(255,225,77,.28) 58%)}
+
+.video{margin:4px auto 22px;max-width:360px;background:var(--hutan);border-radius:20px;padding:10px;
+  box-shadow:0 10px 26px rgba(16,48,31,.18),0 0 0 3px var(--lime)}
+.video video{display:block;width:100%;height:auto;max-height:70vh;border-radius:12px;background:#000}
+.video p{margin:8px 4px 2px;font-family:"Inter",system-ui,sans-serif;font-size:.74rem;color:#cfe3c4;line-height:1.45;text-align:center}
+.video p b{color:var(--kuning);font-weight:600}
+.penceramah{background:var(--kad);border:1px solid var(--garis);border-left:5px solid var(--lime);border-radius:12px;
+  padding:12px 16px;margin:0 0 18px;font-size:.92rem;line-height:1.7}
+.penceramah p{margin:0}
+.sertai{margin-top:44px;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#2f6a17 0%,#16402a 55%,#0d2618 100%);
+  color:#fff;text-align:center;padding:30px 20px 26px;position:relative}
+.sertai::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:2px solid rgba(154,209,2,.25);
+  left:50%;top:-150px;transform:translateX(-50%)}
+.sertai img{position:relative;width:92px;height:92px;border-radius:50%;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.sertai h2{display:block;color:#fff;font-size:1.45rem;margin:14px 0 6px}
+.sertai .lead{color:#dcead2;margin:0 auto 16px;max-width:520px;font-size:1rem}
+.sertai ul{list-style:none;padding:0;margin:0 auto 20px;max-width:420px;text-align:left;font-size:.98rem}
+.sertai li{position:relative;padding:5px 0 5px 28px}
+.sertai li::before{content:"";position:absolute;left:4px;top:15px;width:11px;height:11px;border-radius:50%;background:var(--kuning)}
+.sertai .harga{font-family:"Inter",system-ui,sans-serif;color:var(--lime);font-weight:600;margin:0 0 16px;font-size:.92rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cta a{font-family:"Inter",system-ui,sans-serif;font-weight:600;text-decoration:none;border-radius:999px;padding:12px 20px;
+  font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.cta .utama{background:var(--kuning);color:var(--hitam)}
+.cta .kedua{background:transparent;color:#fff;border:2px solid var(--lime)}
+.cta a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sosial{margin-top:18px;font-family:"Inter",system-ui,sans-serif;font-size:.82rem;color:#cfe3c4}
+.sosial a{color:var(--kuning);text-decoration:none;margin:0 4px;white-space:nowrap;display:inline-block;padding:4px 0}
+.kontras{background:var(--kad);border:1px solid var(--garis);border-radius:14px;padding:14px 16px;margin:12px 0;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}
+.kontras div{border-radius:10px;padding:8px}
+.kontras .ya{background:var(--lembut)}
+.kontras .tidak .ar{opacity:.7}
+.kontras .ar{font-size:1.35rem;margin:0;line-height:1.7}
+.kontras .ya .ar{color:var(--ayat)}
+.kontras small{display:block;font-size:.82rem;color:var(--redup);line-height:1.4}
+
+.kisah{background:var(--kad);border:1px solid var(--garis);border-radius:18px;padding:0;margin:20px 0;overflow:hidden;
+  box-shadow:0 6px 18px rgba(16,48,31,.06)}
+.kisah .kepala{display:flex;gap:14px;align-items:center;padding:16px 20px;background:var(--hutan);color:#fff}
+.kisah .ikon{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;
+  background:#0a1f14;box-shadow:0 0 0 2px var(--lime)}
+.kisah h3{margin:0;font-size:1.1rem;line-height:1.35;color:#fff}
+.kisah .susah{font-size:.86rem;color:#cfe3c4;line-height:1.5}
+.kisah .susah b{color:var(--kuning)}
+.kisah .isi{padding:18px 20px 20px}
+.terj{font-size:.98rem;color:var(--redup);text-align:center;margin:0 0 4px}
+.ref{font-family:"Inter",system-ui,sans-serif;font-size:.76rem;font-weight:500;color:var(--hijau);text-align:center;letter-spacing:.03em}
+.pisah{height:1px;background:var(--garis);margin:16px 0}
+.pengajaran{background:var(--kuning-pucat);border-radius:12px;padding:12px 16px;margin-top:16px;font-size:.98rem;border-left:4px solid var(--kuning)}
+
+.kunci{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:640px){.kunci{grid-template-columns:repeat(4,1fr)}}
+.kunci div{background:var(--kad);border:1px solid var(--garis);border-top:4px solid var(--lime);border-radius:12px;padding:12px 10px;text-align:center}
+.kunci .ar{font-size:1.7rem;color:var(--ayat);line-height:1.5;margin:0}
+.kunci span{display:block;font-size:.86rem;color:var(--redup);line-height:1.45}
+.kunci b{color:var(--teks)}
+
+ul.pandangan{list-style:none;padding:0;margin:0 0 6px}
+ul.pandangan li{position:relative;padding:8px 0 8px 28px;border-bottom:1px dashed var(--garis)}
+ul.pandangan li:last-child{border-bottom:0}
+ul.pandangan li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;
+  background:var(--lime);box-shadow:0 0 0 3px rgba(154,209,2,.25)}
+
+blockquote{margin:16px 0;background:var(--kad);border:1px solid var(--garis);border-right:5px solid var(--daun);
+  border-radius:14px;padding:16px 18px}
+blockquote .ar{font-size:1.25rem;margin:0;color:var(--teks)}
+blockquote .tr{font-size:.98rem;margin:8px 0 8px;padding-top:8px;border-top:1px dashed var(--garis)}
+blockquote cite{display:block;font-style:normal;font-family:"Inter",system-ui,sans-serif;font-size:.74rem;color:var(--redup);line-height:1.55}
+
+.renung{background:linear-gradient(160deg,#16402a 0%,#0d2618 70%,#0a1d12 100%);color:#eef3ea;border-radius:20px;
+  padding:28px 22px;position:relative;overflow:hidden}
+.renung::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;
+  border:2px solid rgba(255,225,77,.18)}
+.renung h2{color:#fff}
+.renung p{margin:0 0 14px;position:relative;z-index:1}
+.renung p:last-child{margin:0;font-size:1.08rem}
+.renung em{color:var(--kuning);font-style:normal}
+
+ol.muhasabah{counter-reset:m;list-style:none;padding:0;margin:0}
+ol.muhasabah li{counter-increment:m;position:relative;padding:12px 14px 12px 52px;margin-bottom:10px;background:var(--kad);
+  border:1px solid var(--garis);border-radius:12px}
+ol.muhasabah li::before{content:counter(m);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;
+  background:var(--kuning);color:var(--hitam);font-family:"Inter",system-ui,sans-serif;font-size:.8rem;font-weight:600;display:grid;place-items:center}
+ul.amal{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.amal li{background:var(--lembut);border-radius:12px;padding:12px 16px;border-left:5px solid var(--daun)}
+ul.amal li b{color:var(--hijau)}
+
+.zikir{text-align:center;margin-top:44px;padding:26px 16px;border-radius:20px;background:var(--kuning-pucat);border:1px solid rgba(255,225,77,.6)}
+.zikir .ar{font-size:2.1rem;color:var(--ayat);margin:0;line-height:1.7}
+.zikir p{color:var(--redup);font-style:italic;margin:2px 0 0}
+
+footer{margin-top:44px;padding-top:18px;border-top:3px solid var(--hutan);font-family:"Inter",system-ui,sans-serif;font-size:.8rem;color:var(--redup);line-height:1.65}
+footer .visi{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:16px;text-align:left}
+footer .visi img{width:46px;height:46px;border-radius:50%}
+footer .visi span{font-family:"Lora",serif;font-style:italic;font-size:1rem;color:var(--teks);line-height:1.4}
+footer .visi b{display:block;font-style:normal;font-family:"Inter",system-ui,sans-serif;font-size:.78rem;color:var(--hijau);letter-spacing:.05em}
+footer ol{padding-left:18px;margin:6px 0 12px}
+
+@media (max-width:520px){
+  body{font-size:17px}
+  .bar .nm{font-size:.7rem}
+  .hero .ar-big{font-size:1.85rem}
+  .hero h1{font-size:1.6rem}
+  .hero .logo{width:96px;height:96px}
+  .ayat{font-size:1.36rem}
+  .kisah .kepala{padding:14px 16px}
+  .kisah .isi{padding:16px}
+}
+
+/* Siri 02: jadual perbandingan */
+.banding{border:1px solid var(--garis);border-radius:14px;overflow:hidden;margin:14px 0 10px;background:var(--kad)}
+.brow{display:grid;grid-template-columns:92px 1fr 1fr;border-top:1px solid var(--garis)}
+.brow:first-child{border-top:0}
+.brow>div{padding:10px 10px;text-align:center}
+.brow>div:first-child{text-align:left;font-family:"Inter",system-ui,sans-serif;font-size:.8rem;font-weight:600;color:var(--hijau);display:flex;align-items:center}
+.brow .ar{display:block;font-family:AmiriAr,"Amiri",serif;font-size:1.3rem;line-height:1.9;color:var(--ayat);direction:rtl}
+.brow small{display:block;font-family:"Inter",system-ui,sans-serif;font-size:.74rem;line-height:1.35;color:var(--redup)}
+.brow .lebih{background:var(--kuning-pucat)}
+.bhead>div{background:var(--hutan);color:var(--kuning);font-family:"Inter",system-ui,sans-serif;font-size:.8rem;font-weight:600;padding:9px 6px}
+.bhead>div.lebih{background:var(--hutan)}
+.kontras .ya small{display:block;font-family:"Inter",system-ui,sans-serif;font-size:.76rem;color:var(--redup);margin-top:4px}
+.kontras .ya u{text-decoration-color:var(--kuning);text-decoration-thickness:3px;text-underline-offset:6px}
+@media (max-width:420px){.brow{grid-template-columns:70px 1fr 1fr}.brow .ar{font-size:1.12rem}}
+@media print{
+  .bar{position:static}
+  .toggle{display:none}
+  body{background:#fff;font-size:12pt}
+  .kisah,blockquote,.renung,ul.amal li,ol.muhasabah li{break-inside:avoid}
+  header.hero,.renung,.kisah .kepala,.bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.nw{white-space:nowrap}
+@font-face{font-family:'KFGQPC Hafs';font-style:normal;font-weight:400;font-display:swap;src:url(kfgqpc-hafs-v18.ttf) format('truetype');unicode-range:U+0020,U+0621-0669,U+0670-06FF}
+.ayat,.ar-big.q,.zikir .ar.q,.q{font-family:'KFGQPC Hafs','AmiriAr','Amiri',serif;font-feature-settings:normal}
+.ayat{line-height:2.2}
+.brow .ar.q{font-family:'KFGQPC Hafs','AmiriAr','Amiri',serif}
+
+@font-face{font-family:AmiriAr;font-weight:400;font-display:swap;src:url(amiri-ar.woff2) format('woff2')}@font-face{font-family:AmiriAr;font-weight:700;font-display:swap;src:url(amiri-ar-b.woff2) format('woff2')}bdi[lang=ar]{font-family:AmiriAr,Amiri,serif;font-size:1.12em}.q bdi[lang=ar]{font-family:inherit;font-size:1em}
+.empat{display:grid;gap:10px;margin:16px 0 10px}
+.bhg{position:relative;background:var(--kad);border:1px solid var(--garis);border-left:5px solid var(--lime);border-radius:14px;padding:12px 16px 12px 54px}
+.bhg .nom{position:absolute;left:14px;top:18px;width:28px;height:28px;border-radius:50%;background:var(--kuning);color:var(--hitam);display:grid;place-items:center;font:600 .85rem "Inter",system-ui,sans-serif}
+.bhg .ar{font-size:1.45rem;line-height:2;color:var(--ayat);margin:0}.bhg .mk{margin:4px 0 0;font-size:.98rem;line-height:1.6}
+.ayat.hd{font-size:1.45rem}
+blockquote .ar.q,blockquote .ar.q b{font-weight:400}blockquote .ar.q{font-size:1.35rem}
+footer a{color:var(--hijau)}
+.zikir .ar{font-style:normal!important}
+blockquote cite,.ref,.video p{font-size:.86rem}.label,.hero .tag{font-size:.76rem}.bar .nm small{font-size:.76rem}footer{font-size:.86rem}
+.renung .nota-kecil{margin-top:16px!important}
+
+/* Tema Rahsia al-Qur'an & Doa: malam hitam, bintang lapan, kuning */
+@font-face{font-family:Tajuk;src:url(marcellus.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Badan;src:url(sans.woff2) format('woff2');font-weight:200 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Badan;src:url(sans-ext.woff2) format('woff2');font-weight:200 900;font-display:swap;unicode-range:U+0100-02FF,U+0300-036F,U+1E00-1EFF}
+@font-face{font-family:SAW;src:url(amiri-ar.woff2) format('woff2');font-display:swap;unicode-range:U+FDFA}
+:root{--hutan:#141414;--hijau:#2f7a10;--kuning:#ffe14d;--kuning-pucat:#fff6c4;--kertas:#fff;--kad:#fff;--lembut:#f4f4ec;--teks:#171717;--redup:#54574e;--garis:#d9dbcf;--ayat:#171717}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--kertas:#101010;--kad:#1a1a1a;--lembut:#232320;--teks:#f3f3ea;--redup:#b9bbae;--garis:#3a3a34;--ayat:#ffe14d;--kuning-pucat:#2c2a14;--hijau:#9ad102}}
+:root[data-theme="dark"]{--kertas:#101010;--kad:#1a1a1a;--lembut:#232320;--teks:#f3f3ea;--redup:#b9bbae;--garis:#3a3a34;--ayat:#ffe14d;--kuning-pucat:#2c2a14;--hijau:#9ad102}
+body{font-family:Badan,SAW,"Source Sans 3",system-ui,sans-serif;font-size:19px;line-height:1.65}
+h1,h2,header h1.judul{font-family:Tajuk,Badan,serif;font-weight:400}
+.bar{background:#141414;border-bottom:0;box-shadow:0 1px 0 #3d3a1a;backdrop-filter:none;-webkit-backdrop-filter:none}
+.bar .nm,.toggle label,.label,.tag,.ref,cite,footer,.sertai .harga,.cta a,.sosial,.video p,.bar .nm{letter-spacing:.03em;font-size:.84rem}
+.toggle{background:#000;border:1px solid #ffe14d;border-radius:6px;padding:3px}
+.toggle label{border-radius:4px;font-size:.95rem;font-weight:700;min-height:38px;padding:6px 14px;color:#fff}
+header,header.hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2780%27%20height%3D%2780%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%2336320f%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M40%208%20L49.4%2017.4%20L62.6%2017.4%20L62.6%2030.6%20L72%2040%20L62.6%2049.4%20L62.6%2062.6%20L49.4%2062.6%20L40%2072%20L30.6%2062.6%20L17.4%2062.6%20L17.4%2049.4%20L8%2040%20L17.4%2030.6%20L17.4%2017.4%20L30.6%2017.4%20Z%27/%3E%3Cpath%20d%3D%27M0%2040H8M72%2040H80M40%200V8M40%2072V80%27/%3E%3C/g%3E%3C/svg%3E") center top/80px,#141414;text-align:left;padding:0}
+header .dalam{max-width:760px;margin:0 auto;padding:40px 16px 40px}
+header.hero::before,header.hero::after,.sertai::before,.renung::after{display:none}
+header .tag,.hero .tag{background:none;color:#9ad102;padding:0;letter-spacing:0;text-transform:none;font-size:1.02rem;font-weight:600;margin:0;border-radius:0}
+header h1.judul,.hero h1{font-size:clamp(2.3rem,9.5vw,3.6rem);line-height:1.08;color:#ffe14d;text-transform:none;letter-spacing:0;margin:8px 0 14px;text-wrap:balance}
+header p,.hero p.sub{font-style:normal;color:#f1f1e6;margin:0;max-width:34em;font-size:1.08rem}
+header p.oleh{font:600 1.15rem Badan,sans-serif;color:#fff;margin:0 0 10px}
+.hero .ar-big{text-align:left;direction:rtl;color:#fff;margin:0;width:fit-content;font-size:2.4rem}
+.pilih{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:22px;color:#fff;font-weight:600;font-size:1rem}
+.pilih .toggle label{min-height:46px;padding:8px 18px;font-size:1.02rem}
+.ayat-jalur{background:#ffe14d;color:#141414}
+.ayat-jalur .dalam{max-width:760px;margin:0 auto;padding:22px 16px 24px;text-align:center}
+.ayat-jalur .ayat{color:#141414;margin:0!important;font-size:2.1rem;line-height:2}
+.ayat-jalur p{margin:0}
+h2{font-size:1.75rem;line-height:1.2}
+h2 .no{width:44px;height:44px;border-radius:0;box-shadow:none;background:#ffe14d;color:#141414;clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%);font:700 1.02rem Badan,sans-serif}
+.pembuka{font-style:normal;font-size:1.22rem;line-height:1.55;background:none;border:0;border-radius:0;padding:0;margin-top:34px}
+.label{letter-spacing:0;text-transform:none;font-size:.95rem!important;border-radius:4px;padding:3px 10px}
+.video{background:#141414;border-radius:6px;box-shadow:none;border:3px solid #ffe14d;max-width:400px}
+.video video{border-radius:2px;max-height:none}
+.penceramah,.kisah,.bhg,blockquote,ol.muhasabah li,ul.amal li,.zikir,.sertai,.renung,.pakar,.ep,.semak li,.pengajaran{border-radius:6px}
+.penceramah,.pakar{border:1px solid var(--garis);background:var(--lembut);font-size:1rem}
+.bhg{border:0;border-top:1px solid var(--garis);border-radius:0;background:none;padding:14px 0 14px 60px}.empat{gap:0;border-bottom:1px solid var(--garis)}
+.bhg .nom,ol.muhasabah li::before{border-radius:0;clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%);width:40px;height:40px;left:4px;font:700 1rem Badan,sans-serif}
+.bhg .ar{font-size:1.65rem}.bhg .mk,.terj,.pengajaran,blockquote .tr{font-size:1.05rem}
+.kisah{box-shadow:none;border:1px solid var(--garis)}.kisah .kepala{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2780%27%20height%3D%2780%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%2336320f%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M40%208%20L49.4%2017.4%20L62.6%2017.4%20L62.6%2030.6%20L72%2040%20L62.6%2049.4%20L62.6%2062.6%20L49.4%2062.6%20L40%2072%20L30.6%2062.6%20L17.4%2062.6%20L17.4%2049.4%20L8%2040%20L17.4%2030.6%20L17.4%2017.4%20L30.6%2017.4%20Z%27/%3E%3Cpath%20d%3D%27M0%2040H8M72%2040H80M40%200V8M40%2072V80%27/%3E%3C/g%3E%3C/svg%3E") 0 0/80px,#141414;padding:16px 18px}
+.kisah .ikon{display:none}.kisah h3{color:#ffe14d;font-size:1.22rem;font-weight:700}.kisah .susah{color:#f1f1e6;font-size:1rem}
+.pengajaran{border-left:0}
+blockquote{border:1px solid var(--garis);background:var(--lembut)}
+ul.pandangan li::before{border-radius:0;box-shadow:none;background:#ffe14d;outline:1px solid #141414;transform:rotate(45deg);top:19px}
+.renung,.sertai{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2780%27%20height%3D%2780%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%2336320f%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M40%208%20L49.4%2017.4%20L62.6%2017.4%20L62.6%2030.6%20L72%2040%20L62.6%2049.4%20L62.6%2062.6%20L49.4%2062.6%20L40%2072%20L30.6%2062.6%20L17.4%2062.6%20L17.4%2049.4%20L8%2040%20L17.4%2030.6%20L17.4%2017.4%20L30.6%2017.4%20Z%27/%3E%3Cpath%20d%3D%27M0%2040H8M72%2040H80M40%200V8M40%2072V80%27/%3E%3C/g%3E%3C/svg%3E") 0 0/80px,#141414}
+.renung p{text-shadow:0 0 6px #141414,0 0 6px #141414}
+.l-renung{background:#9ad102;color:#141414;border:0}
+ol.muhasabah li{border:0;border-top:1px solid var(--garis);border-radius:0;background:none;padding:12px 0 12px 60px;margin:0}
+ul.amal li{background:var(--lembut);border:0}
+.zikir{background:#ffe14d;border:0}.zikir .ar,.zikir p{color:#141414}.zikir p{font-style:normal}
+.sertai li::before{border-radius:0;transform:rotate(45deg);top:14px}
+.sertai h2{font-size:1.75rem;color:#ffe14d}.sertai p,.sertai .lead{color:#f1f1e6}
+.cta a{border-radius:6px;font-size:1.02rem}.cta .kedua{border-color:#ffe14d;background:#141414}
+footer .visi b{font-family:Badan,sans-serif!important}.hero h1{font-weight:400!important}
+.renung{background:#141414!important}
+footer .visi span{font-family:Tajuk,serif;font-style:normal}
+.utama-ep{display:grid;text-decoration:none;color:inherit;border:1px solid var(--garis);border-radius:6px;overflow:hidden;background:var(--kad)}
+.utama-ep img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;display:block}
+.utama-ep .t{padding:18px 18px 20px}.utama-ep h3{font:400 1.7rem/1.15 Tajuk,serif;margin:4px 0 8px}.utama-ep p{margin:0 0 14px;font-size:1.05rem}
+.utama-ep .no{font-weight:700;color:var(--hijau)}
+.utama-ep .buka{display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;background:#141414;color:#ffe14d;font-weight:700;border-radius:6px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .utama-ep .buka{background:#ffe14d;color:#141414}}:root[data-theme="dark"] .utama-ep .buka{background:#ffe14d;color:#141414}
+.utama-ep:hover,.utama-ep:focus-visible{outline:3px solid #ffe14d}
+.depan{margin:14px 0 0;color:var(--redup);font-size:1.02rem}
+.semak li{background:none;border:0;border-top:3px solid #ffe14d;border-radius:0;padding:12px 0 0;font-size:1.05rem}
+@media (min-width:700px){.utama-ep{grid-template-columns:1.15fr 1fr;align-items:stretch}.semak{grid-template-columns:repeat(3,1fr);gap:20px}header .dalam{padding:56px 16px}}
+@media (max-width:520px){body{font-size:18px}.bar .nm{font-size:.78rem}.bar .in{padding:8px 12px}.toggle label{padding:6px 11px}.hero h1{font-size:2.4rem}}
+</style></head>
+<body>
+<input type="radio" name="bahasa" id="lang-ms" class="lang-in" checked aria-label="Bahasa Melayu"><input type="radio" name="bahasa" id="lang-en" class="lang-in" aria-label="English">
+
+<div class="bar"><div class="in">
+  <img src="attartil-logo.png" alt="">
+  <div class="nm">ATTARTIL QURANIC INSTITUTE<small><span class="ms">Nota Renungan</span><span class="en">Reflection Notes</span></small></div>
+  <div class="toggle" role="group" aria-label="Bahasa / Language">
+    <label for="lang-ms">BM</label>
+    <label for="lang-en">ENG</label>
+  </div>
+</div></div>
+
+<header class="hero"><div class="dalam">
+<div><span class="tag"><span class="ms">Rahsia <span class='nw'>al-Qur'an</span> &amp; Doa · Siri 01</span><span class="en">Secrets of the Qur'an &amp; Du'a · <span class='nw'>Episode 01</span></span></span></div>
+<p class="ar-big q" lang="ar">مَنْ تَعَارَّ مِنَ اللَّيْلِ</p><h1><span class="ms">Terjaga Malam: Zikir Sebelum Doa</span><span class="en">Awake at Night: The Dhikr Before the Du'a</span></h1>
+<p class="sub ms">Empat bahagian zikir yang pendek, kemudian satu permintaan.</p>
+<p class="sub en">Four short parts of dhikr, and then one request.</p>
+<div class="pilih"><span>Pilih bahasa / Choose language</span><div class="toggle" role="group" aria-label="Bahasa / Language">
+    <label for="lang-ms">BM</label>
+    <label for="lang-en">ENG</label>
+  </div></div></div></header>
+<main class="wrap">
+<p class="pembuka ms">Terjaga tengah malam selalunya kita sambut dengan mencari telefon, atau dengan memikirkan masalah esok. Dalam hadis <span class='nw'>'Ubadah</span> bin <span class='nw'>as-Samit,</span> Nabi ﷺ mengajar sambutan yang lain: empat bahagian zikir yang pendek, kemudian doa. <b>Zikir dahulu, barulah meminta.</b></p>
+<p class="pembuka en">When we wake in the middle of the night, we usually reach for the phone, or start thinking about tomorrow's problems. In the hadith of <span class='nw'>'Ubadah</span> ibn <span class='nw'>al-Samit,</span> the Prophet ﷺ taught a different response: a short dhikr in four parts, and then du'a. <b>Remembrance first, then the asking.</b></p>
+<section><span class="label l-video"><span class="ms">Inti video</span><span class="en">From the video</span></span>
+<figure class="video">
+<video class="ms" controls playsinline preload="metadata" poster="ilmuan-poster-ms.jpg"><source src="ilmuan-ms.mp4" type="video/mp4"></video>
+<video class="en" controls playsinline preload="metadata" poster="ilmuan-poster-en.jpg"><source src="ilmuan-en.mp4" type="video/mp4"></video>
+<p><span class="ms">Rahsia <span class='nw'>al-Qur'an</span> &amp; Doa · Siri 01 · Ilmuan <span class='nw'>Abd ad-Da'im</span> <span class='nw'>al-Kahil</span><br>Bahasa Arab, sari kata Melayu · 4&nbsp;min&nbsp;30&nbsp;s</span><span class="en">Secrets of the Qur'an &amp; Du'a · Episode 01 · Researcher <span class='nw'>Abd al-Da'im</span> <span class='nw'>al-Kahil</span><br>Arabic, English subtitles · 4&nbsp;min&nbsp;30&nbsp;s</span></p></figure>
+<div class="penceramah"><p class="ms"><b>Penceramah: Ilmuan <span class='nw'>Abd ad-Da'im</span> <span class='nw'>al-Kahil</span></b> (lahir 1966, Homs, Syria). Lulusan Fakulti Kejuruteraan Mekanikal, Universiti Damsyik (1995); penulis dan penyelidik <i>i'jaz</i> (kemukjizatan) <span class='nw'>al-Qur'an</span> dan Sunnah.</p>
+<p class="en"><b>Speaker: Researcher <span class='nw'>Abd al-Da'im</span> <span class='nw'>al-Kahil</span></b> (b. 1966, Homs, Syria). Graduate of the Faculty of Mechanical Engineering, University of Damascus (1995); writer and researcher on the <i>i'jaz</i> (inimitability) of the Qur'an and Sunnah.</p>
+</div>
+<p class="ms">Ringkasan huraian penceramah: <mark><b>zikir ini ada empat bahagian yang mudah dihafal, dan maknanya memberi ketenangan dan harapan.</b></mark> Menurut beliau, ketenangan itu dirasai dengan syarat kita memahami maknanya ketika menyebutnya. Syarat ini daripada penceramah, bukan daripada teks hadis.</p>
+<p class="en">The speaker's explanation in short: <mark><b>this dhikr has four parts that are easy to memorise, and its meanings bring peace and hope.</b></mark> He says this calm is felt on condition that we understand its meaning as we say it. That condition is the speaker's, not the hadith's.</p>
+<div class="empat"><div class="bhg"><span class="nom">1</span><p class="ar q" lang="ar">لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ</p><p class="mk ms">Tiada tuhan (yang berhak disembah) melainkan Allah semata-mata, tiada sekutu <span class='nw'>bagi-Nya</span></p><p class="mk en">There is no god (worthy of worship) but Allah alone, without partner</p></div><div class="bhg"><span class="nom">2</span><p class="ar q" lang="ar">لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ</p><p class="mk ms"><span class='nw'>Bagi-Nya</span> segala kerajaan dan <span class='nw'>bagi-Nya</span> segala pujian, dan Dia Maha Kuasa atas tiap-tiap sesuatu</p><p class="mk en">His is the dominion and His is all praise, and He has power over all things</p></div><div class="bhg"><span class="nom">3</span><p class="ar q" lang="ar">الْحَمْدُ لِلهِ، وَسُبْحَانَ اللهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ</p><p class="mk ms">Segala puji bagi Allah, Maha Suci Allah, tiada tuhan (yang berhak disembah) melainkan Allah, dan Allah Maha Besar</p><p class="mk en">All praise is for Allah, glory be to Allah, there is no god (worthy of worship) but Allah, and Allah is the Greatest</p></div><div class="bhg"><span class="nom">4</span><p class="ar q" lang="ar">وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ</p><p class="mk ms">Tiada daya dan tiada kekuatan melainkan dengan (pertolongan) Allah</p><p class="mk en">There is no power and no strength except through Allah</p></div></div>
+<p class="nota-kecil ms">Pembahagian kepada empat ini cara penceramah untuk memudahkan hafalan; ia bukan pembahagian dalam teks hadis.</p>
+<p class="nota-kecil en">This division into four is the speaker's way of making it easier to memorise; it is not in the text of the hadith.</p>
+</section>
+<section><h2><span class="no">1</span><span class="ms">Hadis Asalnya</span><span class="en">The Original Hadith</span></h2>
+<blockquote><p class="ar q"><b><bdi lang="ar">مَنْ تَعَارَّ مِنَ اللَّيْلِ فَقَالَ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، الْحَمْدُ لِلهِ، وَسُبْحَانَ اللهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ، ثُمَّ قَالَ: اللَّهُمَّ اغْفِرْ لِي، أَوْ دَعَا، اسْتُجِيبَ، فَإِنْ تَوَضَّأَ قُبِلَتْ صَلَاتُهُ</bdi></b></p>
+<p class="tr ms">"Sesiapa yang terjaga pada waktu malam lalu mengucapkan: 'Tiada tuhan melainkan Allah semata-mata, tiada sekutu <span class='nw'>bagi-Nya.</span> <span class='nw'>Bagi-Nya</span> segala kerajaan dan <span class='nw'>bagi-Nya</span> segala pujian, dan Dia Maha Kuasa atas tiap-tiap sesuatu. Segala puji bagi Allah, Maha Suci Allah, tiada tuhan melainkan Allah, Allah Maha Besar, dan tiada daya dan tiada kekuatan melainkan dengan Allah', kemudian dia berkata: 'Ya Allah, ampunkanlah aku', atau dia berdoa, nescaya diperkenankan. Jika dia berwuduk, diterima solatnya."</p><p class="tr en">"Whoever wakes in the night and says: 'There is no god but Allah alone, without partner. His is the dominion and His is all praise, and He has power over all things. All praise is for Allah, glory be to Allah, there is no god but Allah, Allah is the Greatest, and there is no power and no strength except through Allah', then says: 'O Allah, forgive me', or makes du'a, it is answered. And if he makes wudu, his prayer is accepted."</p>
+<cite><span class="ms">Riwayat</span><span class="en">Reported by</span> <span class='nw'>al-Bukhari,</span> <span class="ms">no.</span><span class="en">no.</span> 1154, <span class="ms">daripada <span class='nw'>'Ubadah</span> bin <span class='nw'>as-Samit,</span></span><span class="en">from <span class='nw'>'Ubadah</span> ibn <span class='nw'>al-Samit,</span></span> <i>Sahih <span class='nw'>al-Bukhari</span></i> (<span class="ms">cetakan <span class='nw'>as-Sultaniyyah</span></span><span class="en"><span class='nw'>al-Sultaniyyah</span> edition</span>), <span class='nw'>2/54</span> (Shamela)</cite></blockquote>
+<p class="ms"><b>Empat semakan AtTartil terhadap klip:</b></p>
+<p class="en"><b>Four AtTartil checks on the clip:</b></p>
+<ul class="pandangan ms"><li><b>Waktunya:</b> tajuk asal klip menyebut "sebelum Subuh". Lafaz hadis lebih luas: <b><bdi lang="ar">مِنَ اللَّيْلِ</bdi></b> (pada waktu malam), jadi ia bukan khusus sebelum Subuh sahaja.</li>
+<li><b>"Dan solat":</b> dalam cetakan ini lafaznya "jika dia berwuduk, diterima solatnya". Tambahan "dan solat" ada dalam riwayat Abu Dzar <span class="nw">al-Harawi</span> dan <span class="nw">Abu al-Waqt</span> (perawi kitab Sahih <span class="nw">al-Bukhari),</span> dan itulah maksudnya (<i>Fath <span class="nw">al-Bari</span></i>, <span class="nw">3/41</span>).</li>
+<li><b>"Menjamin":</b> ini perkataan penceramah. Lafaz hadis ialah "diperkenankan". Rujuk bahagian 4 tentang bagaimana Allah memperkenankan doa.</li>
+<li><b>"Turun dari syurga":</b> ini ungkapan penceramah tentang «lā ḥawla wa lā quwwata». Lafaz hadis ialah "satu daripada perbendaharaan syurga".</li></ul>
+<ul class="pandangan en"><li><b>The time:</b> the clip's original title says "before Fajr". The wording of the hadith is wider: <b><bdi lang="ar">مِنَ اللَّيْلِ</bdi></b> (in the night), so it is not only for the time just before Fajr.</li>
+<li><b>"And prays":</b> in this edition the wording is "if he makes wudu, his prayer is accepted". The addition "and prays" is in the narrations of Abu Dharr <span class="nw">al-Harawi</span> and <span class="nw">Abu al-Waqt</span> (transmitters of Sahih <span class="nw">al-Bukhari),</span> and that is the meaning (<i>Fath <span class="nw">al-Bari</span></i>, <span class="nw">3/41</span>).</li>
+<li><b>"Guarantees":</b> this is the speaker's word. The wording of the hadith is "it is answered". See section 4 on how Allah answers du'a.</li>
+<li><b>"Came down from Paradise":</b> this is the speaker's expression about “lā ḥawla wa lā quwwata”. The wording of the hadith is "one of the treasures of Paradise".</li></ul></section>
+<section><h2><span class="no">2</span><span class="ms">Zikir yang Mengubah Cara Kita Melihat Masalah</span><span class="en">A Dhikr That Changes How We See Our Problems</span></h2>
+<article class="kisah"><div class="kepala"><div class="ikon">🤲</div><div><h3><span class="ms">«Wa lahul-ḥamd»: pujian dan tambahan nikmat</span><span class="en">“Wa lahul-ḥamd”: praise and increase</span></h3><div class="susah"><span class="ms">bahagian kedua</span><span class="en">the second part</span></div></div></div><div class="isi"><p class="ayat" lang="ar">وَإِذۡ تَأَذَّنَ رَبُّكُمۡ <mark>لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ</mark> وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ ٧</p><p class="terj ms">Dan (ingatlah) ketika Tuhan kamu memberitahu: "Demi sesungguhnya! Jika kamu bersyukur nescaya Aku akan tambahi <span class='nw'>nikmatKu</span> kepada kamu, dan demi sesungguhnya, jika kamu kufur ingkar sesungguhnya <span class='nw'>azabKu</span> amatlah keras".</p><p class="terj en">And (remember) when your Lord made known to you: “Truly, if you give thanks, I will add to My favours upon you; and truly, if you deny them in ingratitude, My torment is harsh indeed.”</p><p class="ref">Ibrahim 14:7</p>
+<div class="pengajaran ms">💡 <b>Perhatikan:</b> ayat ini menyebut <i>syukur</i>, manakala zikir ini menyebut <i>ḥamd</i> (pujian). Penceramah mengaitkan kedua-duanya. Pada renungan kami, kaitannya jelas: memuji Allah ialah satu cara bersyukur <span class='nw'>kepada-Nya.</span></div><div class="pengajaran en">💡 <b>Notice:</b> the verse speaks of <i>shukr</i> (thankfulness), while the dhikr says <i>ḥamd</i> (praise). The speaker links the two. In our reflection the link is clear: praising Allah is one way of thanking Him.</div></div></article>
+<article class="kisah"><div class="kepala"><div class="ikon">🐋</div><div><h3><span class="ms">«Wa <span class='nw'>subḥāna-Llāh»:</span> tasbih yang menyelamatkan</span><span class="en">“Wa <span class='nw'>subḥāna-Llāh”:</span> the tasbih that rescues</span></h3><div class="susah"><span class="ms">bahagian ketiga · kisah Nabi Yunus</span><span class="en">the third part · the story of Prophet Yunus</span></div></div></div><div class="isi"><p class="ayat" lang="ar">فَلَوۡلَآ أَنَّهُۥ كَانَ مِنَ <mark>ٱلۡمُسَبِّحِينَ</mark> ١٤٣ لَلَبِثَ فِي بَطۡنِهِۦٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ ١٤٤</p><p class="terj ms">Maka kalaulah ia bukan dari orang-orang yang sentiasa mengingati Allah (dengan zikir dan tasbih), Tentulah ia akan tinggal di dalam perut ikan itu hingga ke hari manusia dibangkitkan keluar dari kubur.</p><p class="terj en">Had he not been one of those who constantly remembered Allah (with dhikr and tasbih), he would surely have stayed in the belly of the fish until the day people are raised from their graves.</p><p class="ref"><span class="ms"><span class='nw'>as-Saffat</span></span><span class="en"><span class='nw'>al-Saffat</span></span> 37:143–144</p>
+<div class="pengajaran ms">💡 <b>Perhatikan:</b> yang menyelamatkan Nabi Yunus ialah tasbih. Tetapi tasbih yang bila: sebelum ditelan ikan, atau di dalam perutnya? Ulama berbeza pandangan (bahagian 3).</div><div class="pengajaran en">💡 <b>Notice:</b> what rescued Prophet Yunus was tasbih. But tasbih when: before the fish swallowed him, or inside its belly? The scholars differ (section 3).</div></div></article>
+<p class="ms">Penceramah juga menyebut lafaz bahagian ketiga ini sebagai <i>ghirās</i> <span class='nw'><i>al-jannah</i></span> (tanaman syurga). Asalnya hadis Ibn <span class='nw'>Mas'ud,</span> tentang pesan Nabi Ibrahim kepada Nabi ﷺ pada malam Israk:</p>
+<p class="en">The speaker also calls the words of this third part <i>ghirās</i> <span class='nw'><i>al-jannah</i></span> (the plantings of Paradise). This comes from the hadith of Ibn <span class='nw'>Mas'ud,</span> about what Prophet Ibrahim told the Prophet ﷺ on the night of the Isra':</p>
+<blockquote><p class="ar q"><b><bdi lang="ar">وَأَخْبِرْهُمْ أَنَّ الْجَنَّةَ طَيِّبَةُ التُّرْبَةِ عَذْبَةُ الْمَاءِ، وَأَنَّهَا قِيعَانٌ، وَأَنَّ غِرَاسَهَا سُبْحَانَ اللهِ، وَالْحَمْدُ لِلهِ، وَلَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ</bdi></b></p>
+<p class="tr ms">"…dan khabarkanlah kepada mereka bahawa syurga itu baik tanahnya, tawar airnya, dan ia tanah lapang yang rata, dan tanamannya ialah <span class='nw'>subḥāna-Llāh,</span> <span class='nw'>al-ḥamdu</span> <span class='nw'>li-Llāh,</span> lā ilāha <span class='nw'>illa-Llāh</span> dan <span class='nw'>Allāhu akbar."</span></p><p class="tr en">"…and tell them that Paradise has good soil and sweet water, that it is a level plain, and that its plantings are <span class='nw'>subḥāna-Llāh,</span> <span class='nw'>al-ḥamdu</span> <span class='nw'>li-Llāh,</span> lā ilāha <span class='nw'>illa-Llāh</span> and <span class='nw'>Allāhu akbar."</span></p>
+<cite><span class="ms">Riwayat <span class='nw'>at-Tirmizi,</span> no. 3462, <i>Sunan</i> (tahkik, iaitu suntingan ilmiah, Bashar), <span class='nw'>5/455</span> (Shamela). <span class='nw'>At-Tirmizi</span> menilainya <i>hasan gharib</i> (baik, melalui jalur yang tunggal) dari jalan ini. Sebahagian ulama mengkritik sanadnya; <span class='nw'>al-Albani</span> menilainya <i>hasan <span class='nw'>li-ghayrih</span></i> (baik kerana disokong riwayat lain), <i>Sahih <span class='nw'>at-Targhib</span></i>, <span class='nw'>2/231,</span> no. 1550.</span><span class="en">Reported by <span class='nw'>al-Tirmidhi,</span> no. 3462, <i>Sunan</i> (ed. Bashar), <span class='nw'>5/455</span> (Shamela). <span class='nw'>Al-Tirmidhi</span> graded it <i>hasan gharib</i> (good, through a single route) by this chain. Some scholars criticised its chain; <span class='nw'>al-Albani</span> graded it <i>hasan <span class='nw'>li-ghayrih</span></i> (good because other reports support it), <i>Sahih <span class='nw'>al-Targhib</span></i>, <span class='nw'>2/231,</span> no. 1550.</span></cite></blockquote>
+<article class="kisah"><div class="kepala"><div class="ikon">💎</div><div><h3><span class="ms">«Lā ḥawla wa lā quwwata»: khazanah penutup</span><span class="en">“Lā ḥawla wa lā quwwata”: the closing treasure</span></h3><div class="susah"><span class="ms">bahagian keempat</span><span class="en">the fourth part</span></div></div></div><div class="isi"><p class="ayat hd" lang="ar">قُلْ: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ؛ فَإِنَّهَا كَنْزٌ مِنْ كُنُوزِ الْجَنَّةِ</p><p class="terj ms">"Katakanlah: <i>lā ḥawla wa lā quwwata illā <span class="nw">bi-Llāh</span></i>, kerana ia satu daripada perbendaharaan syurga."</p><p class="terj en">"Say: <i>lā ḥawla wa lā quwwata illā <span class="nw">bi-Llāh</span></i>, for it is one of the treasures of Paradise."</p><p class="ref"><span class="ms">Hadis riwayat <span class=nw>al-Bukhari,</span> no. 6384, daripada Abu Musa; <span class=nw>8/82</span> (Shamela)</span><span class="en">Hadith reported by <span class=nw>al-Bukhari,</span> no. 6384, from Abu Musa; <span class=nw>8/82</span> (Shamela)</span></p><div class="pengajaran ms">💡 <b>Perhatikan:</b> menurut penceramah, maknanya: tiada apa berubah pada diri saya atau keadaan saya melainkan dengan perintah dan kekuatan daripada Allah. Pada renungan kami, sebab itulah ia sesuai menutup zikir, sejurus sebelum kita meminta.</div><div class="pengajaran en">💡 <b>Notice:</b> according to the speaker it means: nothing changes in me or in my situation except by Allah's command and strength from Him. In our reflection, that is why it fits as the close of the dhikr, just before we ask.</div></div></article>
+</section>
+<section><h2><span class="no">3</span><span class="ms">Apa Kata Ulama?</span><span class="en">What the Scholars Say</span></h2>
+<span class="label l-ulama"><span class="ms">Nukilan · ada perbezaan pandangan</span><span class="en">Quoted · scholars differ</span></span>
+<p class="ms"><b>(a) Kenapa «taʿārra», bukan «istayqaẓa» (terjaga)?</b> Ulama berbeza tentang makna <b><bdi lang='ar'>تَعَارَّ</bdi></b>:</p>
+<p class="en"><b>(a) Why “taʿārra”, and not “istayqaẓa” (woke up)?</b> The scholars differ on the meaning of <b><bdi lang='ar'>تَعَارَّ</bdi></b>:</p>
+<ul class="pandangan ms"><li><b>Kebanyakan ulama:</b> terjaga dengan mengeluarkan suara.</li><li><b>Ibn <span class="nw">at-Tin:</span></b> pada zahir hadis, maknanya terjaga.</li><li><b><span class="nw">Tha'lab</span> menukil pelbagai pendapat:</b> tersedar; bercakap; mengetahui; atau menggeliat dan mengerang.</li></ul>
+<ul class="pandangan en"><li><b>Most scholars:</b> waking while making a sound.</li><li><b>Ibn <span class="nw">al-Tin:</span></b> on the face of the hadith, it means waking up.</li><li><b><span class="nw">Tha'lab</span> relates several views:</b> becoming aware; speaking; knowing; or stretching and moaning.</li></ul>
+<p class="ms">Ibn Hajar mengemukakan satu kemungkinan: orang yang terjaga mungkin bersuara dengan selain zikir, maka kelebihan ini khusus bagi orang yang suaranya ketika terjaga ialah zikir. Menurutnya, inilah rahsia dipilih lafaz «taʿārra», bukan «istayqaẓa». Kemudian katanya:</p>
+<p class="en">Ibn Hajar raises a possibility: a person may wake uttering something other than dhikr, so this virtue is specific to the one whose waking sound is dhikr. This, he says, is the secret of choosing “taʿārra” over “istayqaẓa”. He then says:</p>
+<blockquote><p class="ar"><b><bdi lang="ar">وَإِنَّمَا يَتَّفِقُ ذَلِكَ لِمَنْ تَعَوَّدَ الذِّكْرَ وَاسْتَأْنَسَ بِهِ، وَغَلَبَ عَلَيْهِ حَتَّى صَارَ حَدِيثَ نَفْسِهِ فِي نَوْمِهِ وَيَقَظَتِهِ</bdi></b></p>
+<p class="tr ms">"Hal itu hanya berlaku pada orang yang biasa berzikir dan berasa mesra dengannya, dan zikir itu menguasainya sehingga menjadi bisikan dirinya ketika tidur dan jaga."</p><p class="tr en">"That happens only for one who has grown used to dhikr and is at ease with it, until it so fills him that it becomes the speech of his inner self, asleep and awake."</p>
+<cite>Ibn Hajar <span class="ms">(w. 852H)</span><span class="en">(d. 852H)</span>, <i>Fath <span class='nw'>al-Bari</span></i> (<span class="ms">cetakan</span><span class="en">ed.</span> <span class='nw'><span class="ms">as</span><span class="en">al</span>-Salafiyyah),</span> <span class='nw'>3/40</span> (Shamela); <span class="ms">semua makna di atas juga dari halaman ini</span><span class="en">the meanings listed above are also from this page</span></cite></blockquote>
+<p class="ms"><b>(b) Tasbih Nabi Yunus: apa dan bila?</b></p>
+<p class="en"><b>(b) The tasbih of Prophet Yunus: what and when?</b></p>
+<ul class="pandangan ms"><li><b>Amalannya ketika senang, sebelum ditimpa ujian:</b> <span class="nw">ad-Dahhak</span> bin Qays, <span class="nw">Abu al-'Aliyah,</span> Wahb bin Munabbih, Qatadah dan lain-lain; dipilih oleh Ibn Jarir <span class="nw">at-Tabari.</span></li><li><b>Makna «musabbiḥīn» (orang yang bertasbih) di sini ialah orang yang solat:</b> Ibn <span class="nw">'Abbas,</span> Sa'id bin Jubayr, <span class="nw">al-Hasan</span> dan lain-lain. Sebahagian menyatakan solat itu sebelum ujian; <span class="nw">al-Hasan</span> pula, dalam riwayat <span class="nw">at-Tabari,</span> menyatakan ia solat yang dilakukannya di dalam perut ikan.</li><li><b>Doanya di dalam perut ikan</b> <span class="nw">(al-Anbiya'</span> 21:87): riwayat lain daripada Sa'id bin Jubayr dan selainnya.</li></ul>
+<ul class="pandangan en"><li><b>His deeds in times of ease, before the trial:</b> <span class="nw">al-Dahhak</span> ibn Qays, <span class="nw">Abu al-'Aliyah,</span> Wahb ibn Munabbih, Qatadah and others; the view chosen by Ibn Jarir <span class="nw">al-Tabari.</span></li><li><b>Here “musabbiḥīn” (those who glorify Allah) means those who pray:</b> Ibn <span class="nw">'Abbas,</span> Sa'id ibn Jubayr, <span class="nw">al-Hasan</span> and others. Some said this prayer was before the trial; <span class="nw">al-Hasan,</span> as <span class="nw">al-Tabari</span> reports, said it was a prayer he made inside the fish.</li><li><b>His du'a inside the fish</b> <span class="nw">(al-Anbiya'</span> 21:87): another report from Sa'id ibn Jubayr and others.</li></ul>
+<p class='nota-kecil'>Ibn Kathir <span class="ms">(w. 774H)</span><span class="en">(d. 774H)</span>, <i>Tafsir</i> (Dar Ibn <span class='nw'>al-Jawzi),</span> <span class='nw'>6/397</span>; <span class='nw'><span class="ms">at</span><span class="en">al</span>-Tabari</span> <span class="ms">(w. 310H)</span><span class="en">(d. 310H)</span>, <i>Tafsir</i>, <span class='nw'>21/108–110</span> (Shamela).</p>
+<p class="ms"><b>(c) Makna «lā ḥawla wa lā quwwata».</b> <span class='nw'>Al-Qadi</span> <span class='nw'>'Iyad</span> menukil huraian Ibn <span class='nw'>Mas'ud:</span></p>
+<p class="en"><b>(c) The meaning of “lā ḥawla wa lā quwwata”.</b> <span class='nw'>Al-Qadi</span> <span class='nw'>'Iyad</span> relates the explanation of Ibn <span class='nw'>Mas'ud:</span></p>
+<blockquote><p class="ar"><b><bdi lang="ar">لا حول عن المعصية إلا بعصمة الله ولا قوة على الطاعة إلا بعون الله</bdi></b></p>
+<p class="tr ms">"Tiada daya (untuk berpaling) daripada maksiat melainkan dengan pemeliharaan Allah, dan tiada kekuatan untuk taat melainkan dengan pertolongan Allah."</p><p class="tr en">"There is no power (to turn) away from sin except by Allah's protection, and no strength to obey except by Allah's help."</p>
+<cite><span class='nw'>Al-Qadi</span> <span class='nw'>'Iyad</span> <span class="ms">(w. 544H)</span><span class="en">(d. 544H)</span>, <i>Ikmal <span class='nw'>al-Mu'lim</span></i>, <span class='nw'>8/200</span> (Shamela)</cite></blockquote>
+</section>
+<section><h2><span class="no">4</span><span class="ms">Adakah Doa Pasti Diperkenankan?</span><span class="en">Is Every Du'a Answered?</span></h2>
+<p class="ayat" lang="ar">وَقَالَ رَبُّكُمُ <mark>ٱدۡعُونِيٓ أَسۡتَجِبۡ لَكُمۡۚ</mark></p><p class="terj ms">Dan Tuhan kamu berfirman: "Berdoalah kamu <span class='nw'>kepadaKu</span> nescaya Aku perkenankan doa permohonan kamu…"</p><p class="terj en">And your Lord has said: “Make du'a to Me, and I will grant what you ask of Me…”</p><p class="ref"><span class="ms">Ghafir 40:60 (sebahagian ayat)</span><span class="en">Ghafir 40:60 (part of the verse)</span></p>
+<p class="ms">Ibn Battal menyebut hadis zikir malam ini sebagai <b>janji</b> Allah, dan Allah <b><bdi lang='ar'>لا يخلف الميعاد</bdi></b> (tidak memungkiri janji). Beliau juga mengingatkan supaya orang yang mengamalkannya mengikhlaskan niat (<i>Sharh Sahih <span class='nw'>al-Bukhari</span></i>, <span class='nw'>3/147–148</span>, Shamela). Namun «diperkenankan» tidak semestinya bermaksud «diberi <span class='nw'>serta-merta»</span>. Nabi ﷺ bersabda:</p>
+<p class="en">Ibn Battal describes this hadith of the night dhikr as Allah's <b>promise</b>, and Allah <b><bdi lang='ar'>لا يخلف الميعاد</bdi></b> (does not break His promise). He also reminds whoever acts on it to make the intention sincere (<i>Sharh Sahih <span class='nw'>al-Bukhari</span></i>, <span class='nw'>3/147–148</span>, Shamela). Yet “answered” does not always mean “given at once”. The Prophet ﷺ said:</p>
+<blockquote><p class="ar q"><b><bdi lang="ar">مَا مِنْ مُسْلِمٍ يَدْعُو بِدَعْوَةٍ لَيْسَ فِيهَا إِثْمٌ، وَلَا قَطِيعَةُ رَحِمٍ، إِلَّا أَعْطَاهُ اللهُ بِهَا إِحْدَى ثَلَاثٍ: إِمَّا أَنْ تُعَجَّلَ لَهُ دَعْوَتُهُ، وَإِمَّا أَنْ يَدَّخِرَهَا لَهُ فِي الْآخِرَةِ، وَإِمَّا أَنْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا</bdi></b></p>
+<p class="tr ms">"Tiada seorang Muslim pun yang berdoa dengan doa yang tiada dosa dan tiada pemutusan silaturahim padanya, melainkan Allah memberinya satu daripada tiga: disegerakan doanya, atau disimpan untuknya di akhirat, atau dipalingkan daripadanya keburukan yang seumpamanya."</p><p class="tr en">"No Muslim makes a du'a that has no sin in it and no cutting of family ties, except that Allah gives him one of three: his du'a is hastened for him, or it is stored for him in the Hereafter, or a harm equal to it is turned away from him."</p>
+<cite><span class="ms">Riwayat Ahmad, no. 11133, daripada <span class='nw'>Abu Sa'id</span> <span class='nw'>al-Khudri,</span> <i>Musnad</i> <span class='nw'>(ar-Risalah),</span> <span class='nw'>17/213–214</span> (Shamela). Pentahkik (penyunting ilmiah) <i>Musnad</i> menilai sanadnya <i>jayyid</i> (baik); <span class='nw'>al-Hakim</span> menilainya sahih sanadnya dan dipersetujui <span class='nw'>az-Zahabi,</span> seperti dinukil pentahkik.</span><span class="en">Reported by Ahmad, no. 11133, from <span class='nw'>Abu Sa'id</span> <span class='nw'>al-Khudri,</span> <i>Musnad</i> <span class='nw'>(al-Risalah),</span> <span class='nw'>17/213–214</span> (Shamela). The editors of the <i>Musnad</i> grade its chain <i>jayyid</i> (good); <span class='nw'>al-Hakim</span> graded its chain sahih and <span class='nw'>al-Dhahabi</span> agreed, as the editors cite.</span></cite></blockquote>
+<p class="ms">Satu perkara boleh menghalangnya: <span class='nw'>tergesa-gesa.</span> Dalam hadis riwayat Malik daripada Abu Hurayrah:</p>
+<p class="en">One thing can hold it back: haste. In the hadith reported by Malik from Abu Hurayrah:</p>
+<blockquote><p class="ar q"><b><bdi lang="ar">يُستجابُ لأحدِكُم ما لَمْ يَعْجَلْ، فيقولُ: قد دعَوتُ فلَمْ يُسْتَجبْ لي</bdi></b></p>
+<p class="tr ms">"Doa seseorang kamu diperkenankan selagi dia tidak tergesa-gesa, lalu berkata: 'Aku sudah berdoa, tetapi tidak diperkenankan.'"</p><p class="tr en">"The du'a of any of you is answered as long as he is not hasty, saying: 'I made du'a, but it was not answered.'"</p>
+<cite><span class="ms"><i><span class='nw'>Al-Muwatta'</span></i> (569), melalui</span><span class="en"><i><span class='nw'>Al-Muwatta'</span></i> (569), via</span> Ibn <span class='nw'>'Abd al-Barr</span> <span class="ms">(w. 463H)</span><span class="en">(d. 463H)</span>, <i><span class='nw'><span class="ms">at</span><span class="en">al</span>-Tamhid</span></i> (<span class="ms">tahkik</span><span class="en">ed.</span> Bashar), <span class='nw'>7/130</span> (Shamela)</cite></blockquote>
+</section>
+<section class="renung"><span class="label l-renung"><span class="ms">Tadabbur · renungan peribadi</span><span class="en">Tadabbur · personal reflection</span></span><h2><span class="no">5</span><span class="ms">Bekal Senang untuk Hari Susah</span><span class="en">Provision in Ease for the Day of Hardship</span></h2>
+<div class="ms"><p>Perhatikan susunannya: tauhid, kerajaan Allah, pujian, tasbih, takbir, penyerahan, <em>dan barulah «Ya Allah, ampunkanlah aku»</em>. Sebelum kita menyebut masalah, kita menyebut siapa Tuhan kita. Selepas itu masalah yang sama kelihatan lebih kecil.</p>
+<p>Ketika menghuraikan kisah Nabi Yunus, <span class="nw">al-Baydawi</span> berkata: <b><bdi lang="ar">ومن أقبل عليه في السراء أخذ بيده عند الضراء</bdi></b> (sesiapa yang menghadap <span class="nw">kepada-Nya</span> ketika senang, Dia memimpin tangannya ketika susah). Zikir malam yang sunyi, ketika tiada <span class="nw">apa-apa</span> yang mendesak, ialah bekal itu.</p>
+<p>Ibn <span class="nw">al-Qayyim</span> pula berkata tentang zikir: <b><bdi lang="ar">فليس للخائف الذي قد اشتد خوفه أنفع من ذكر الله</bdi></b> (bagi orang yang sangat takut, tiada yang lebih bermanfaat daripada mengingati Allah). Pukul tiga pagi ialah waktu kebimbangan paling kuat bersuara. Hadis ini memberi kita suara yang lain untuk didahulukan.</p></div>
+<div class="en"><p>Look at the order: tawhid, Allah's dominion, praise, tasbih, takbir, surrender, <em>and only then “O Allah, forgive me”</em>. Before we name our problem, we name who our Lord is. After that, the same problem looks smaller.</p>
+<p>On the story of Prophet Yunus, <span class="nw">al-Baydawi</span> says: <b><bdi lang="ar">ومن أقبل عليه في السراء أخذ بيده عند الضراء</bdi></b> (whoever turns to Him in times of ease, He takes him by the hand in times of hardship). A quiet dhikr in the night, when nothing is pressing, is that provision.</p>
+<p>And Ibn <span class="nw">al-Qayyim</span> says of dhikr: <b><bdi lang="ar">فليس للخائف الذي قد اشتد خوفه أنفع من ذكر الله</bdi></b> (for one whose fear has become intense, nothing is more beneficial than the remembrance of Allah). Three in the morning is when worry speaks loudest. This hadith gives us another voice to put first.</p></div>
+<p class="nota-kecil" style="color:#cfe3c4;font-size:.9rem"><span class="nw">Al-Baydawi</span> <span class="ms">(w. 685H)</span><span class="en">(d. 685H)</span>, <i>Anwar <span class="nw"><span class="ms">at</span><span class="en">al</span>-Tanzil</span></i>, <span class="nw">5/18</span>, <span class="ms">tentang</span><span class="en">on</span> 37:143–144; Ibn <span class="nw">al-Qayyim</span> <span class="ms">(w. 751H)</span><span class="en">(d. 751H)</span>, <i><span class="nw">Al-Wabil</span> <span class="nw"><span class="ms">as</span><span class="en">al</span>-Sayyib</span></i> (Dar <span class="nw">al-Hadith),</span> <span class="ms">hlm.</span><span class="en">p.</span> 77 (Shamela).</p></section>
+<section><h2><span class="no">6</span><span class="ms">Muhasabah (menilai diri)</span><span class="en">Muhasabah <span class='nw'>(self-reflection)</span></span></h2>
+<ol class="muhasabah ms"><li>Apabila saya terjaga pada waktu malam, apakah perkara pertama yang saya capai: telefon, atau nama Allah?</li><li>Ketika menyebut «Dia Maha Kuasa atas tiap-tiap sesuatu», adakah satu masalah yang masih saya anggap mustahil?</li><li>Adakah saya pernah berhenti berdoa kerana berasa «aku sudah berdoa, tetapi tidak diperkenankan»?</li></ol>
+<ol class="muhasabah en"><li>When I wake in the night, what do I reach for first: my phone, or the name of Allah?</li><li>As I say “He has power over all things”, is there one problem I still treat as impossible?</li><li>Have I ever stopped making du'a because I felt “I made du'a, but it was not answered”?</li></ol></section>
+<section><h2><span class="no">7</span><span class="ms">Amalan Minggu Ini</span><span class="en">Practice This Week</span></h2>
+<ul class="amal ms"><li><b>Hafal satu bahagian sehari:</b> empat bahagian dalam empat hari, dengan maknanya.</li><li><b>Letakkan zikir di tepi katil:</b> salin pada kad kecil, supaya mudah dibaca apabila terjaga.</li><li><b>Sebut, kemudian minta:</b> mulakan dengan «Allāhumma <span class="nw">ighfir lī»</span> (Ya Allah, ampunkanlah aku), kemudian satu hajat.</li><li><b>Jika mampu, bangun:</b> berwuduk dan solat dua rakaat.</li></ul>
+<ul class="amal en"><li><b>Memorise one part a day:</b> four parts in four days, with their meaning.</li><li><b>Keep the dhikr by your bed:</b> copy it on a small card, so it is easy to read when you wake.</li><li><b>Say it, then ask:</b> begin with “Allāhumma <span class="nw">ighfir lī”</span> (O Allah, forgive me), then one need.</li><li><b>If you can, get up:</b> make wudu and pray two rak'ahs.</li></ul></section>
+<div class="zikir"><p class="ar q" lang="ar">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ</p><p class="ms">Tiada daya dan tiada kekuatan melainkan dengan (pertolongan) Allah.</p>
+<p class="en">There is no power and no strength except through Allah.</p>
+</div>
+  <section class="sertai">
+    <img src="attartil-logo.png" alt="AtTartil Quranic Institute">
+    <h2><span class="ms">Ingin memahami <span class="nw">al-Qur'an</span> seperti ini?</span><span class="en">Want to understand the Qur'an like this?</span></h2>
+    <p class="lead ms">Sertai <b>AFAM (AtTartil Full-Access Membership)</b> dan teruskan perjalanan daripada membaca, kepada memahami, merenung dan mengamalkan <span class="nw">al-Qur'an.</span></p>
+    <p class="lead en">Join <b>AFAM (AtTartil Full-Access Membership)</b> and continue the journey from reading the Qur'an to understanding, reflecting on and living it.</p>
+    <ul class="ms">
+      <li>Akses kepada kelas rakaman dan <span class="nw">program-program</span> lepas AtTartil</li>
+      <li>Kandungan tadabbur dan bahasa <span class="nw">al-Qur'an</span></li>
+      <li>Belajar ikut masa anda, di <span class="nw">mana-mana</span> peranti</li>
+      <li>Komuniti pelajar untuk bertanya dan saling menyokong</li>
+    </ul>
+    <ul class="en">
+      <li>Access to AtTartil's recorded classes and past programmes</li>
+      <li>Tadabbur and Qur'anic language content</li>
+      <li>Learn at your own pace, on any device</li>
+      <li>A learners' community for questions and support</li>
+    </ul>
+    <p class="harga"><span class="ms">$10 sebulan atau $120 setahun</span><span class="en">$10 a month or $120 a year</span></p>
+    <div class="cta">
+      <a class="utama" href="https://attartilqi.com/afam" target="_blank" rel="noopener"><span class="ms">Sertai AFAM</span><span class="en">Join AFAM</span> →</a>
+      <a class="kedua" href="https://wa.me/6593725111" target="_blank" rel="noopener"><span class="ms">Tanya di WhatsApp</span><span class="en">Ask on WhatsApp</span></a>
+    </div>
+    <p class="sosial"><span class="ms">Ikuti AtTartil:</span><span class="en">Follow AtTartil:</span><br>
+      <a href="https://www.instagram.com/attartilqi/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/attartil" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/channel/UCPv1RPGjbULC0Wfx9BQ3v1Q" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@attartilcs" target="_blank" rel="noopener">TikTok</a> · <a href="https://chat.whatsapp.com/JCuiFYFNTSn3CycNfE0k6T" target="_blank" rel="noopener"><span class="ms">Komuniti WhatsApp</span><span class="en">WhatsApp Community</span></a></p>
+  </section>
+
+<p style="text-align:center;margin:36px 0 0;font-family:Badan,system-ui,sans-serif;font-weight:600"><a href="../" style="color:var(--hijau);text-decoration:none">← <span class="ms">Semua siri Rahsia <span class=nw>al-Qur&#39;an</span> &amp; Doa</span><span class="en">All episodes</span></a></p>
+<footer><div class="visi"><img src="attartil-logo.png" alt=""><span><b>ATTARTIL QURANIC INSTITUTE</b>"Where Qur'anic Knowledge Transforms Lives"</span></div><div class="ms"><b>Rujukan</b><ol>
+<li>Teks ayat: Mushaf Madinah (riwayat Hafs 'an 'Asim), fon KFGQPC Uthmanic Script Hafs; disemak dengan <span class="nw">al-Maktabah</span> <span class="nw">al-Shamela.</span></li>
+<li>Terjemahan ayat (BM): <i>Tafsir Pimpinan <span class="nw">ar-Rahman</span></i>, Sheikh Abdullah Basmeih (JAKIM). Terjemahan ayat (Inggeris) dan terjemahan hadis: terjemahan ringkas AtTartil.</li>
+<li><i>Sahih <span class="nw">al-Bukhari</span></i>, 1154 (<span class="nw">2/54</span>) dan 6384 (<span class="nw">8/82</span>); <span class="nw">at-Tirmizi,</span> <i>Sunan</i>, 3462 (<span class="nw">5/455</span>); <span class="nw">al-Albani,</span> <i>Sahih <span class="nw">at-Targhib</span></i>, <span class="nw">2/231</span>; Ahmad, <i>Musnad</i>, 11133 (<span class="nw">17/213–214</span>); Ibn Battal, <i>Sharh Sahih <span class="nw">al-Bukhari</span></i>, <span class="nw">3/147–148</span>; Ibn Hajar, <i>Fath <span class="nw">al-Bari</span></i>, <span class="nw">3/40–41</span>; <span class="nw">al-Qadi</span> <span class="nw">'Iyad,</span> <i>Ikmal <span class="nw">al-Mu'lim</span></i>, <span class="nw">8/200</span>; Ibn <span class="nw">'Abd al-Barr,</span> <i><span class="nw">at-Tamhid</span></i>, <span class="nw">7/130</span>; <span class="nw">at-Tabari,</span> <i>Tafsir</i>, <span class="nw">21/108–110</span>; Ibn Kathir, <i>Tafsir</i>, <span class="nw">6/397</span>; <span class="nw">al-Baydawi,</span> <i>Anwar <span class="nw">at-Tanzil</span></i>, <span class="nw">5/18</span>; Ibn <span class="nw">al-Qayyim,</span> <i><span class="nw">al-Wabil</span> <span class="nw">as-Sayyib</span></i>, hlm. 77 (<span class="nw">al-Maktabah</span> <span class="nw">al-Shamela;</span> halaman mungkin berbeza dalam cetakan lain).</li>
+<li>Klip: saluran rasmi <span class="nw">Abd ad-Da&#39;im</span> <span class="nw">al-Kahil</span> di YouTube (10 November 2026), dipendekkan oleh AtTartil daripada <span class='nw'>kira-kira</span> 11 minit kepada kira-kira 4 minit 25 saat (tidak termasuk kad penutup). Bahagian yang tidak dimasukkan boleh ditonton di <a href="https://www.youtube.com/watch?v=boledAQEWRg" target="_blank" rel="noopener">video asal</a>.</li>
+<li>Biodata penceramah: <a href="https://kaheel7.net/?page_id=603" target="_blank" rel="noopener">laman beliau</a>.</li></ol>
+<p>Bahagian bertanda "Tadabbur" ialah renungan peribadi, bukan tafsir. Nota ini ialah bahan pembelajaran dan bukan fatwa.</p></div><div class="en"><b>References</b><ol>
+<li>Verse text: the Madinah Mushaf (Hafs 'an 'Asim), KFGQPC Uthmanic Script Hafs font; checked against <span class="nw">al-Maktabah</span> <span class="nw">al-Shamela.</span></li>
+<li>Malay verse translation: <i>Tafsir Pimpinan <span class="nw">ar-Rahman</span></i>, Sheikh Abdullah Basmeih (JAKIM). English verse translation, following Basmeih's meaning, and hadith translations: AtTartil's own.</li>
+<li><i>Sahih <span class="nw">al-Bukhari</span></i>, 1154 (<span class="nw">2/54</span>) and 6384 (<span class="nw">8/82</span>); <span class="nw">al-Tirmidhi,</span> <i>Sunan</i>, 3462 (<span class="nw">5/455</span>); <span class="nw">al-Albani,</span> <i>Sahih <span class="nw">al-Targhib</span></i>, <span class="nw">2/231</span>; Ahmad, <i>Musnad</i>, 11133 (<span class="nw">17/213–214</span>); Ibn Battal, <i>Sharh Sahih <span class="nw">al-Bukhari</span></i>, <span class="nw">3/147–148</span>; Ibn Hajar, <i>Fath <span class="nw">al-Bari</span></i>, <span class="nw">3/40–41</span>; <span class="nw">al-Qadi</span> <span class="nw">'Iyad,</span> <i>Ikmal <span class="nw">al-Mu'lim</span></i>, <span class="nw">8/200</span>; Ibn <span class="nw">'Abd al-Barr,</span> <i><span class="nw">al-Tamhid</span></i>, <span class="nw">7/130</span>; <span class="nw">al-Tabari,</span> <i>Tafsir</i>, <span class="nw">21/108–110</span>; Ibn Kathir, <i>Tafsir</i>, <span class="nw">6/397</span>; <span class="nw">al-Baydawi,</span> <i>Anwar <span class="nw">al-Tanzil</span></i>, <span class="nw">5/18</span>; Ibn <span class="nw">al-Qayyim,</span> <i><span class="nw">al-Wabil</span> <span class="nw">al-Sayyib</span></i>, p. 77 (<span class="nw">al-Maktabah</span> <span class="nw">al-Shamela;</span> pagination may differ in other editions).</li>
+<li>Clip: the official YouTube channel of <span class="nw">Abd al-Da&#39;im</span> <span class="nw">al-Kahil</span> (10 November 2026), shortened by AtTartil from about 11 minutes to about 4 minutes 25 seconds (not counting the end card). The parts left out can be seen in <a href="https://www.youtube.com/watch?v=boledAQEWRg" target="_blank" rel="noopener">the original video</a>.</li>
+<li>Speaker biography: <a href="https://kaheel7.net/?page_id=603" target="_blank" rel="noopener">his website</a>.</li></ol>
+<p>The section marked "Tadabbur" is personal reflection, not tafsir. These notes are learning material and not a fatwa.</p></div></footer>
+</main>
+<script>
+(function(){
+  var root=document.documentElement;
+  var titles={ms:"Terjaga Malam: Zikir Sebelum Doa",en:"Awake at Night: The Dhikr Before the Du'a"};
+  var r={ms:document.getElementById("lang-ms"),en:document.getElementById("lang-en")};
+  function set(lang,save){
+    r[lang].checked=true;
+    root.setAttribute("data-lang",lang);
+    root.setAttribute("lang",lang);
+    document.title=titles[lang];
+    var v=document.querySelectorAll("video");
+    for(var j=0;j<v.length;j++){if(!v[j].classList.contains(lang)){try{v[j].pause();}catch(e){}}}
+    if(save){try{localStorage.setItem("rahsia-doa-lang",lang);}catch(e){}}
+  }
+  var q=null;
+  try{q=new URLSearchParams(location.search).get("lang");}catch(e){}
+  if(q==="bm")q="ms";
+  var saved=null;
+  try{saved=localStorage.getItem("rahsia-doa-lang");}catch(e){}
+  if(q==="ms"||q==="en"){set(q,true);}
+  else if(saved==="ms"||saved==="en"){set(saved,false);}
+  else if(r.en.checked){set("en",false);}
+  r.ms.addEventListener("change",function(){set("ms",true);});
+  r.en.addEventListener("change",function(){set("en",true);});
+})();
+</script>
+</body></html>
